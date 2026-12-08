@@ -1,0 +1,10 @@
+project = 'Toddler Play Area Tampa - Playgrounds of Tampa'
+author = 'Playgrounds of Tampa'
+release = '1.0'
+extensions = []
+templates_path = ['_templates']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+html_theme = 'alabaster'
+html_title = 'Toddler Play Area Tampa - Playgrounds of Tampa'
+html_static_path = []
+master_doc = 'index'
